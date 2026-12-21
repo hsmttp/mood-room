@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mood room</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Cpath fill='%23e5574c' d='M1 2h6v5H1z'/%3E%3Cpath fill='%23fffaf0' d='M2 3h4v3H2z'/%3E%3Cpath fill='%23222' d='M4 3h1v2H4zM4 4h2v1H4z'/%3E%3Cpath fill='%23f4c542' d='M1 1h2v1H1zM5 1h2v1H5z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <filter id="b1"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="1"/><feDisplacementMap in="SourceGraphic" scale="2.2"/></filter>
+  <filter id="b2"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="2.2"/></filter>
+  <filter id="b3"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="13"/><feDisplacementMap in="SourceGraphic" scale="2.2"/></filter>
+</svg>
+<canvas id="room" aria-label="your pixel bedroom. every object also has a name tag button."></canvas>
+<div id="tags"></div>
+<div id="bubble" hidden></div>
+<div id="catbub" hidden></div>
+<div id="tools" hidden></div>
+<nav id="hud" aria-label="view">
+  <button type="button" class="ibtn" data-do="turn:-1" aria-label="turn room left" title="turn room left"><svg class="ic" viewBox="0 0 24 24"><path d="M19 18c1.500-7-4-12-12-9.500M10.500 4C9 5.500 7.500 7 5.800 8.700c2 1.300 4 2.500 6.200 3.700"/></svg></button>
+  <button type="button" class="ibtn" id="b-tags" data-do="tags" aria-label="name tags" title="name tags (T)"><svg class="ic" viewBox="0 0 24 24"><path d="M2.500 12.500C7 5 17 4.800 21.500 12.300 17 19.500 7 19.700 2.500 12.500zM12 9c4 0 4 6.200-.1 6.200C8 15.200 8 9 12 9z"/></svg></button>
+  <button type="button" class="ibtn" data-do="turn:1" aria-label="turn room right" title="turn room right"><svg class="ic" viewBox="0 0 24 24"><path d="M5 18C3.500 11 9 6 17 8.500M13.500 4c1.500 1.500 3 3 4.700 4.700-2 1.300-4 2.500-6.200 3.700"/></svg></button>
+</nav>
+<section id="panel" role="dialog" tabindex="-1" hidden></section>
+<div id="ask" hidden></div>
+<div id="ring" role="alertdialog" aria-label="alarm" hidden></div>
+<div id="toasts" role="status"></div>
+<div id="enter"><h1>mood room</h1><p></p><button type="button" id="knock">come in</button></div>
+<script src="vendor/three.min.js"></script>
+<script src="js/state.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/sky.js"></script>
+<script src="js/items.js"></script>
+<script src="js/world.js"></script>
+<script src="js/character.js"></script>
+<script src="js/cat.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
