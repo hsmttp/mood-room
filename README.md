@@ -1,4 +1,7 @@
-# mood room
+# mood-room by hp
+
+**Try it live:** https://hsmttp.github.io/mood-room/  
+Part of [Hasmit Patel's portfolio](https://github.com/hsmttp).
 
 A pixel bedroom that does your to-do list with you. Double-click `index.html` to open it in Chrome or Edge. There is nothing to install.
 
